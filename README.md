@@ -62,7 +62,7 @@
 
 ###
 
-<p align="left">• ...<br>• ...<br>• ...</p>
+<p align="left">• 📊 <a href="https://github.com/leonardo-eid/Analise-Desempenho-Escolar_ICMC-Jr"><b>Analise-Desempenho-Escolar_ICMC-Jr</b></a>: exploratory analysis and predictive modeling of student performance data.<br>• 📈 <a href="https://github.com/leonardo-eid/Regressao-Linear_Educacao-Renda_SME0220"><b>Regressao-Linear_Educacao-Renda_SME0220</b></a>: simple linear regression of income on education across São Paulo's municipalities.<br>• 🎓 <a href="https://github.com/leonardo-eid/Leitura-Visual-Comunidade-USP_SCC0252"><b>Leitura-Visual-Comunidade-USP_SCC0252</b></a>: interactive web app with coordinated visualizations of USP's university community.</p>
 
 ###
 
